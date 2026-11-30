@@ -17,22 +17,6 @@ The programs are implemented using **Python, OpenCV, NumPy, Matplotlib, and Goog
 
 ---
 
-## 📁 Repository Contents
-
-| Notebook | Lab | Topic |
-|---|---|---|
-| `DIP_lab_001.ipynb` | Lab 01 | Basic image processing operations |
-| `DIP_lab_002.ipynb` | Lab 02 | Point processing operations (resizing & cropping) |
-| `DIP_lab_003.ipynb` | Lab 03 | Image enhancement techniques (digital negative) |
-| `DIP_lab_004.ipynb` | Lab 04 | Application of logarithmic transformation |
-| `DIP_lab_005.ipynb` | Lab 05 | Power-law (gamma) transformation |
-| `DIP_lab_006.ipynb` | Lab 06 | Brightness, contrast, and negative transformation |
-| `DIP_lab_007.ipynb` | Lab 07 | Implementation of histogram equalization |
-| `DIP_lab_008.ipynb` | Lab 08 | Different types of image filtering |
-| `DIP_lab_009.ipynb` | Lab 09 | Binary morphological operations |
-
----
-
 ## 📚 Lab Exercises
 
 ### Lab 01 — Basic image processing operations
